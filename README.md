@@ -1,4 +1,4 @@
-# Hi, I'm Mariam 👋
+# Hi, I'm Mariam Khalaila 👋
 
 **Junior Software Developer & Data Analyst** · B.Sc. in Computer Science and Management, Tel Aviv University · AWS Certified Cloud Practitioner
 
