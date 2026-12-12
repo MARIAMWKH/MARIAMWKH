@@ -21,8 +21,8 @@ I like building things that solve real problems, from backend services and micro
 
 | Project | What it does | Tech |
 |---|---|---|
-| [**GitAlert**](https://github.com/NashaatAlkean/AlertHub) | Microservices system that keeps managers up to date on team progress by collecting Git events (bugs, pull requests, enhancements) and sending reports by email, SMS and a real-time dashboard *(team project)* | Java, Spring Boot, SQL, Docker, Kubernetes |
-| [**Ketch**](https://github.com/hendbishara/Ketch) | Shared delivery route optimization: a modified Dijkstra-based algorithm clusters nearby orders into shared routes *(final academic project, team project)* | Python, Flask, React, MySQL, NetworkX |
+| [**GitAlert**](https://github.com/MARIAMWKH/AlertHub) | Microservices system that keeps managers up to date on team progress by collecting Git events (bugs, pull requests, enhancements) and sending reports by email, SMS and a real-time dashboard *(team project)* | Java, Spring Boot, SQL, Docker, Kubernetes |
+| [**Ketch**](https://github.com/MARIAMWKH/Ketch) | Shared delivery route optimization: a modified Dijkstra-based algorithm clusters nearby orders into shared routes *(final academic project, team project)* | Python, Flask, React, MySQL, NetworkX |
 | [**Autonomous Vacuum Simulation**](https://github.com/MARIAMWKH/vacuum_cleaner_project) | Pathfinding for house exploration, wall detection, dirt collection and battery-aware movement | C++, BFS, DFS, A* |
 
 ## 📫 Let's connect
